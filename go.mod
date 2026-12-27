@@ -3,4 +3,4 @@ module github.com/PastureStack/usage-telemetry-agent
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
